@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand Colors - Law Pact Logo Palette */
+    --primary: #0d2235; /* Dark Navy */
+    --primary-foreground: #ffffff;
+    
+    --accent: #b89a78; /* Bronze */
+    --accent-foreground: #0d2235;
+    
+    --background: #ffffff;
+    --foreground: #0d2235;
+    
+    --card: #ffffff;
+    --card-foreground: #0d2235;
+    
+    --surface: #f8f9fa;
+    
+    --border: #e5e7eb;
+    
+    --text-primary: #0d2235;
+    --text-secondary: #6b7280;
+    
+    --success: #25D366; /* WhatsApp Green */
+    --success-foreground: #ffffff;
+    
+    --error: #ef4444;
+    --warning: #f59e0b;
+    --info: #3b82f6;
+  }
+}
+
+@layer utilities {
+  /* Animations */
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  @keyframes float-delayed {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-15px);
+    }
+  }
+  
+  .animate-fade-in-up {
+    animation: fade-in-up 0.8s ease-out;
+  }
+  
+  .animate-fade-in {
+    animation: fade-in 1.2s ease-out;
+  }
+  
+  .animate-float {
+    animation: float 8s ease-in-out infinite;
+  }
+  
+  .animate-float-delayed {
+    animation: float-delayed 10s ease-in-out infinite;
+    animation-delay: 2s;
+  }
+  
+  /* Shadow utilities */
+  .shadow-cta {
+    box-shadow: 0 4px 14px 0 rgba(184, 154, 120, 0.4);
+  }
+  
+  .shadow-bronze-glow {
+    box-shadow: 0 0 20px rgba(184, 154, 120, 0.6);
+  }
+  
+  .shadow-card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+}
